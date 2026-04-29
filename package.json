@@ -1,0 +1,54 @@
+{
+  "name": "eslint-config-brightspace-typescript",
+  "version": "0.0.0",
+  "description": "Common Brightspace TypeScript eslint configs.",
+  "keywords": [
+    "d2l",
+    "eslint",
+    "eslintconfig",
+    "typescript"
+  ],
+  "homepage": "https://github.com/Brightspace/eslint-config-brightspace-typescript",
+  "bugs": {
+    "url": "https://github.com/Brightspace/eslint-config-brightspace-typescript/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Brightspace/eslint-config-brightspace-typescript.git"
+  },
+  "license": "Apache-2.0",
+  "author": "D2L Corporation",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "/configs"
+  ],
+  "scripts": {
+    "lint": "npm run lint:eslint",
+    "lint:eslint": "eslint .",
+    "fix": "npm run fix:eslint",
+    "fix:eslint": "eslint . --fix",
+    "test": "npm run lint"
+  },
+  "dependencies": {
+    "@stylistic/eslint-plugin": "^5",
+    "eslint": "^9",
+    "eslint-config-brightspace": "^3",
+    "eslint-import-resolver-typescript": "^3",
+    "eslint-plugin-chai-friendly": "^1",
+    "eslint-plugin-import": "^2",
+    "eslint-plugin-mocha": "^11",
+    "eslint-plugin-playwright": "^2",
+    "typescript-eslint": "^8"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1",
+    "@types/mocha": "^10",
+    "@types/node": "^22",
+    "lit": "^3",
+    "typescript": "^5"
+  }
+}
